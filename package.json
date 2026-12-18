@@ -26,10 +26,10 @@
       "source": "./src/index.ts",
       "types": {
         "import": "./dist/index.d.ts",
-        "require": "./dist/index.d.cts"
+        "require": "./dist/node.d.cts"
       },
       "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "require": "./dist/node.cjs"
     },
     "./node": {
       "source": "./src/node.ts",
